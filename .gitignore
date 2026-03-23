@@ -1,0 +1,24 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+
+.env
+
+
+NoteBooks/chatbot.db
+NoteBooks/chatbot.db-shm
+NoteBooks/chatbot.db-wal
+NoteBooks/chroma_db/
+NoteBooks/thebook.pdf
+chatbot.db
+chatbot.db-x-checkpoints-11-checkpoint.bin
+NoteBooks/How To Make Money Trading With Charts ( PDFDrive ).pdf
+NoteBooks/Santosh_Sakre.pdf
